@@ -1,5 +1,12 @@
 # Logic
 
+Considere o seguinte argumento descrito em lógica de predicados.
+
+$(\exists y)(\forall x)Lxy$  
+$\therefore (\forall x)(\exists y)Lxy$  
+
+A seguir, é possível verificar que o argumento é válido pela seguinte prova por contradição.
+
 ` 1` $(\exists y)(\forall x)Lxy$  
 `  ` $\bullet \therefore (\forall x)(\exists y)Lxy$  
 ` 2` $\bullet \text{sup:} \neg(\forall x)(\exists y)Lxy$  
