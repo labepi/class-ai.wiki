@@ -1,7 +1,7 @@
 # Logic
 
 ` 1` $(\exists y)(\forall x)Lxy$  
-`  ` $\therefore (\forall x)(\exists y)Lxy$  
+`  ` $\bullet \therefore (\forall x)(\exists y)Lxy$  
 ` 2` $\bullet \text{sup:} \neg(\forall x)(\exists y)Lxy$  
 ` 3` $\circ \therefore (\exists x)\neg(\exists y)Lxy \qquad$ `RQ em 2`  
 ` 4` $\circ \therefore \neg(\exists y)Lay \qquad$            `DE em 3`  
