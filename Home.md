@@ -1,9 +1,13 @@
-# Logic
+# Predicate Logic
 
 Considere o seguinte argumento descrito em lógica de predicados.
 
 $(\exists y)(\forall x)Lxy$  
 $\therefore (\forall x)(\exists y)Lxy$  
+
+Assumindo, por exemplo, que o predicado $Lab$ estabelece que $a$ gosta de $b$, temos que a premissa $(\exists y)(\forall x)Lxy$ afirma que, no universo de discurso, existe $y$ para todo $x$ tal que $x$ gosta de $y$.
+A partir dessa única premissa, o argumento conclui que para todo $x$ existe $y$ tal que $x$ gosta de $y$.
+Em lingaguem natural, o argumento define que se existe alguém de quem todo mundo gosta, então todo mundo gosta de alguém.
 
 A seguir, é possível verificar que o argumento é válido pela seguinte prova por contradição.
 
