@@ -27,5 +27,6 @@ A seguir, é possível verificar que o argumento é válido pela seguinte prova 
 
 # References
 
-[1] Markus Triska. [Logical Foundations of Prolog](https://youtube.com/playlist?list=PLEvH6T-1oh76mgfZm5QbLQoRsyr87BhiR).  
-[2] Peter Flach. Simply Logical: [Logic and Logic Programming](https://book.simply-logical.space/src/text/1_part_i/_part_i.html).
+[1] Harry Gensler. [Introduction to Logic](https://www.routledge.com/Introduction-to-Logic/Gensler/p/book/9781138910591).  
+[2] Peter Flach. [Simply Logical](https://book.simply-logical.space/src/simply-logical.html).  
+[3] Markus Triska. [The Power of Prolog](https://www.metalevel.at/prolog).
