@@ -1,4 +1,6 @@
-# Predicate Logic
+# Prolog Programming
+
+## Predicate Logic
 
 Considere o seguinte argumento descrito em lógica de predicados.
 
@@ -22,3 +24,8 @@ A seguir, é possível verificar que o argumento é válido pela seguinte prova 
 ` 8` $\bullet \therefore \neg {L}ab \qquad$                       `DU em 5`  
 ` 9` $\therefore \neg\neg(\forall x)(\exists y)Lxy \qquad$        `RAA em 2, cont. 7 e 8`  
 `10` $\therefore (\forall x)(\exists y)Lxy \qquad$                `SN em 9`
+
+# References
+
+[1] Markus Triska. [Logical Foundations of Prolog](https://youtube.com/playlist?list=PLEvH6T-1oh76mgfZm5QbLQoRsyr87BhiR).  
+[2] Peter Flach. Simply Logical: [Logic and Logic Programming](https://book.simply-logical.space/src/text/1_part_i/_part_i.html).
