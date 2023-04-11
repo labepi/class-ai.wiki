@@ -64,6 +64,8 @@ Utilizando o operador `:-` (dois pontos traço) para representar a operação de
 
 Sobre a sintaxe da linguagem cabe reforçar que todos o elementos terminam com `.` (ponto) e que nas consultas o operador de implicação `:-` é substituído por `?-`.
 
+Uma questão importante relacionada a utilização de cláusulas de Horn é que o processo de dedução ou prova de programas é significativamente simplificado. Ainda assim, é conveniente questionar se essa simplificação não reduz de forma significativa o poder de expressão da lógica de predicados. Nesse contexto, é importante saber que as cláusulas de Horn são um subconjunto da linguagem da lógica de predicados e que não possui o mesmo poder de expressão. Porém, é conhecido que com a utilização cláusulas de Horn é possível construir programas com a mesma representatividade computacional da máquina de Turing. Dessa forma, a utilização de cláusulas de Horn permite escrever programas para tudo que é computável.
+
 # References
 
 [1] Harry Gensler. [Introduction to Logic](https://www.routledge.com/Introduction-to-Logic/Gensler/p/book/9781138910591).  
