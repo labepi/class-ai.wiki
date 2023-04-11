@@ -54,6 +54,15 @@ $$(A \vee \neg B) \Leftrightarrow (B \rightarrow A) \text{ ,}$$
 é possível reescrever a cláusula definitiva anterior como $((G_1 \wedge \dots \wedge G_n) \rightarrow H)$, ou
 $$(H \leftarrow (G_1 \wedge \dots \wedge G_n)) \text{ .}$$
 
+## The Language
+
+Prolog usa as três cláusulas de Horn apresentadas como elementos de linguagem para construção de programas.
+Utilizando o operador `:-` (dois pontos traço) para representar a operação de implicação $\leftarrow$, e `,` (vírgula) para a conjunção $\wedge$, tem-se os seguintes elementos de linguagem:
+  * **regras**: cláusulas definitivas no formato `H :- G1, ..., Gn.`, onde `Gi` le-se objetivo;
+  * **fatos**: cláusulas unitárias no formato `H.`; e
+  * **consultas**: cláusulas objetivo no formato `?- G1, ..., Gn.`.  
+É importante notar que o operador de implicação `:-` é substituído por `?-` em consultas.
+
 # References
 
 [1] Harry Gensler. [Introduction to Logic](https://www.routledge.com/Introduction-to-Logic/Gensler/p/book/9781138910591).  
