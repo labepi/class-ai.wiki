@@ -58,7 +58,7 @@ $$(H \leftarrow (G_1 \wedge \dots \wedge G_n)) \text{ .}$$
 
 Prolog usa as três cláusulas de Horn apresentadas como elementos de linguagem para construção de programas.
 Utilizando o operador `:-` (dois pontos traço) para representar a operação de implicação $\leftarrow$, e `,` (vírgula) para a conjunção $\wedge$, tem-se os seguintes elementos de linguagem:
-  * **regras**: cláusulas definitivas no formato `H :- G1, ..., Gn.`, onde `Gi` le-se objetivo;
+  * **regras**: cláusulas definitivas no formato `H :- G1, ..., Gn.`, onde `Gi` lê-se objetivo;
   * **fatos**: cláusulas unitárias no formato `H.`; e
   * **consultas**: cláusulas objetivo no formato `?- G1, ..., Gn.`.
 
