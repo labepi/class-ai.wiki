@@ -60,8 +60,9 @@ Prolog usa as três cláusulas de Horn apresentadas como elementos de linguagem 
 Utilizando o operador `:-` (dois pontos traço) para representar a operação de implicação $\leftarrow$, e `,` (vírgula) para a conjunção $\wedge$, tem-se os seguintes elementos de linguagem:
   * **regras**: cláusulas definitivas no formato `H :- G1, ..., Gn.`, onde `Gi` le-se objetivo;
   * **fatos**: cláusulas unitárias no formato `H.`; e
-  * **consultas**: cláusulas objetivo no formato `?- G1, ..., Gn.`.  
-É importante notar que o operador de implicação `:-` é substituído por `?-` em consultas.
+  * **consultas**: cláusulas objetivo no formato `?- G1, ..., Gn.`.
+
+Sobre a sintaxe da linguagem cabe reforçar que todos o elementos terminam com `.` (ponto) e que nas consultas o operador de implicação `:-` é substituído por `?-`.
 
 # References
 
