@@ -9,7 +9,7 @@ $\therefore (\forall x)(\exists y)Lxy \qquad$ `conclusão`
 
 Assumindo, por exemplo, que o predicado $Lab$ estabelece que $a$ gosta de $b$, temos que a premissa afirma que, no universo de discurso, existe $y$ para todo $x$ tal que $x$ gosta de $y$.
 A partir dessa única premissa, o argumento conclui que para todo $x$ existe $y$ tal que $x$ gosta de $y$.
-Em lingaguem natural, o argumento define que se existe alguém de quem todo mundo gosta, então todo mundo gosta de alguém.
+Em linguagem natural, o argumento define que se existe alguém de quem todo mundo gosta, então todo mundo gosta de alguém.
 
 A seguir, é possível verificar que o argumento é válido pela seguinte prova por contradição.
 
@@ -27,15 +27,29 @@ A seguir, é possível verificar que o argumento é válido pela seguinte prova 
 
 ## Horn Clauses
 
-Uma **fórmula atômica**, ou **átomo**, tem formato $P t_1 \dots t_n$, onde $P$ representa um predicado e $t_i$ um termo.
+Uma **fórmula atômica**, ou **átomo**, tem formato $P t_1 \dots t_n$ , onde $P$ representa um predicado e $t_i$ um termo.
 Por exemplo, $Pj$ para representar "João é Professor" e $Arj$ para representar que "Romeu ama Julieta".
 
 Um **literal** é um átomo ou a negação de um átomo, denominados, respectivamente, literal positivo e literal negativo.
 Por exemplo, $Pj$ é um literal positivo, enquanto $\neg Pj$ é um literal negativo.
 
-Uma **cláusula** é uma disjunção de literais no formato $L_1 \vee L_2 \vee \dots \vee L_n$, onde cada $L_i$ é um literal.
+Uma **cláusula** é uma disjunção de literais no formato $(L_1 \vee L_2 \vee \dots \vee L_n)$ , onde cada $L_i$ é um literal.
 
-Uma **cláusula de Horn** é uma cláusula com no máximo um literal positivo.
+Uma **cláusula de Horn** é uma cláusula com no máximo um literal positivo, podendo ser subclassificada em:
+  * **cláusula definitiva**, uma cláusula de Horn com exatamente um literal positivo;
+  * **cláusula unitária**, uma cláusula definitiva sem literais negativos; e
+  * **cláusula objetivo**, uma cláusula de Horn sem literais positivos.
+
+Cláusulas definitivas podem ser interpretadas como regras de inferência.
+Por exemplo, considere a seguinte cláusula
+$$(H \vee \neg G_1 \vee \dots \vee \neg G_n) \text{ ,}$$
+que pode ser reescrita como 
+$$(H \vee \neg (G_1 \wedge \dots \wedge G_n)) \text{ .}$$
+
+Utilizando a seguinte equivalência semântica entre a disjunção e a implicação
+$$(A \vee \neg B) \Leftrightarrow (B \rightarrow A) \text{ ,}$$
+é possível reescrever a cláusula definitiva anterior como $(\neg (G_1 \wedge \dots \wedge G_n) \rightarrow H)$, ou
+$$(H \leftarrow \neg (G_1 \wedge \dots \wedge G_n)) \text{ .}$$
 
 # References
 
