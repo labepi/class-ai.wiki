@@ -1,5 +1,8 @@
 # Prolog Programming
 
+Prolog é uma linguagem declarativa fundamentada na utilização de um formato específico de construção de cláusulas da lógica de predicados.
+Essas cláusulas, denominadas cláusulas de Horn, e conceitos da lógica de predicados são explorados a seguir.
+
 ## Predicate Logic
 
 Considere o seguinte argumento descrito em lógica de predicados.
@@ -7,7 +10,7 @@ Considere o seguinte argumento descrito em lógica de predicados.
 $(\exists y)(\forall x)Lxy \qquad$            `premissa`  
 $\therefore (\forall x)(\exists y)Lxy \qquad$ `conclusão`  
 
-Assumindo, por exemplo, que o predicado $Lab$ estabelece que $a$ gosta de $b$, temos que a premissa afirma que, no universo de discurso, existe $y$ para todo $x$ tal que $x$ gosta de $y$.
+Assumindo, por exemplo, que o predicado relacional $Lab$ estabelece que $a$ gosta de $b$, temos que a premissa afirma que, no universo de discurso, existe $y$ para todo $x$ tal que $x$ gosta de $y$.
 A partir dessa única premissa, o argumento conclui que para todo $x$ existe $y$ tal que $x$ gosta de $y$.
 Em linguagem natural, o argumento define que se existe alguém de quem todo mundo gosta, então todo mundo gosta de alguém.
 
