@@ -25,6 +25,18 @@ A seguir, é possível verificar que o argumento é válido pela seguinte prova 
 ` 9` $\therefore \neg\neg(\forall x)(\exists y)Lxy \qquad$        `RAA em 2, cont. 7 e 8`  
 `10` $\therefore (\forall x)(\exists y)Lxy \qquad$                `SN em 9`
 
+## Horn Clauses
+
+Uma **fórmula atômica**, ou **átomo**, tem formato $P t_1 \dots t_n$, onde $P$ representa um predicado e $t_i$ um termo.
+Por exemplo, $Pj$ para representar "João é Professor" e $Arj$ para representar que "Romeu ama Julieta".
+
+Um **literal** é um átomo ou a negação de um átomo, denominados, respectivamente, literal positivo e literal negativo.
+Por exemplo, $Pj$ é um literal positivo, enquanto $\neg Pj$ é um literal negativo.
+
+Uma **cláusula** é uma disjunção de literais no formato $L_1 \vee L_2 \vee \dots \vee L_n$, onde cada $L_i$ é um literal.
+
+Uma **cláusula de Horn** é uma cláusula com no máximo um literal positivo.
+
 # References
 
 [1] Harry Gensler. [Introduction to Logic](https://www.routledge.com/Introduction-to-Logic/Gensler/p/book/9781138910591).  
