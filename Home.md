@@ -48,8 +48,8 @@ $$(H \vee \neg (G_1 \wedge \dots \wedge G_n)) \text{ .}$$
 
 Utilizando a seguinte equivalência semântica entre a disjunção e a implicação
 $$(A \vee \neg B) \Leftrightarrow (B \rightarrow A) \text{ ,}$$
-é possível reescrever a cláusula definitiva anterior como $(\neg (G_1 \wedge \dots \wedge G_n) \rightarrow H)$, ou
-$$(H \leftarrow \neg (G_1 \wedge \dots \wedge G_n)) \text{ .}$$
+é possível reescrever a cláusula definitiva anterior como $((G_1 \wedge \dots \wedge G_n) \rightarrow H)$, ou
+$$(H \leftarrow (G_1 \wedge \dots \wedge G_n)) \text{ .}$$
 
 # References
 
