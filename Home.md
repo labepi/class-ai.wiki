@@ -85,6 +85,8 @@ X = p,
 Y = j.
 ```
 
+> **NOTA** - É possível experimentar programação em Prolog na plataforma on-line [SWISH](https://swish.swi-prolog.org/).
+
 # References
 
 [1] Harry Gensler. [Introduction to Logic](https://www.routledge.com/Introduction-to-Logic/Gensler/p/book/9781138910591).  
