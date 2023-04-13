@@ -123,8 +123,10 @@ onde o predicado $I(a,b)$ é verdadeiro se é possível vincular o termo $b$ ao 
 
 Nessa cláusula definitiva é primeiro verificado pela avaliação do primeiro literal se $n>0$.
 Se verdadeiro, o segundo literal vincula à variável $n_1$ o valor $n-1$.
-A resolução do terceiro literal pelo sistema de dedução irá vincular a variável $r_1$ o valor do $(n-1)!$.
+A resolução do terceiro literal pelo sistema de dedução irá vincular a variável $r_1$ o valor do $(n-1)!$ a partir de sucessivas resoluções até encontrar como caso base o fato $F(0, 1)$.
 Com a vinculação de $r_1$, o quarto literal vincula à variável $r$ o resultado de $n \times r_1$, concluindo a inferência de $F(n,r)$.
+
+O programa a seguir implementa essas cláusulas utilizando `>` para o predicado $B$, `is` para o predicado $I$, `-` para o predicado $M$ e `*` para o predicado $P$.
 
 ```prolog
 factorial(0, 1).
