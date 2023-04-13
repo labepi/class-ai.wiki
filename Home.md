@@ -69,6 +69,11 @@ Uma questão importante relacionada a utilização de cláusulas de Horn é que 
 Considere o seguinte programa.
 
 ```prolog
+love(romeo,juliet).
+love(paris,juliet).
+```
+
+```prolog
 lover(r).
 lover(p).
 loved(j).
