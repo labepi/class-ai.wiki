@@ -66,12 +66,32 @@ Sobre a sintaxe da linguagem cabe reforçar que todos o elementos terminam com `
 
 Uma questão importante relacionada a utilização de cláusulas de Horn é que o processo de dedução ou prova de programas é significativamente simplificado por causa da sua sintaxe simples. Embora essa simplificação reduza o poder de expressão da lógica de predicados, é conhecido que com a utilização cláusulas de Horn é possível construir programas com a mesma representatividade computacional da máquina de Turing. Ou seja, a utilização de cláusulas de Horn permite escrever programas para tudo que é conhecido como computável.
 
+### Dedução
+
 Considere o seguinte programa.
 
 ```prolog
 love(romeo,juliet).
 love(paris,juliet).
 ```
+
+Esse programa representa um dos possíveis universos de discurso do argumento apresentado no início da Secção [Predicate Logic](#predicate-logic).
+
+```
+?- love(X,Y).
+X = romeo,
+Y = juliet 
+```
+
+```
+?- love(X,Y).
+X = romeo,
+Y = juliet ;
+X = paris,
+Y = juliet.
+```
+
+> **NOTA** - É possível experimentar programação em Prolog na plataforma on-line [SWISH](https://swish.swi-prolog.org/).
 
 ```prolog
 lover(r).
@@ -89,12 +109,6 @@ Y = j ;
 X = p,
 Y = j.
 ```
-
-> **NOTA** - É possível experimentar programação em Prolog na plataforma on-line [SWISH](https://swish.swi-prolog.org/).
-
-## Exemplos
-
-### Dedução
 
 1. Alice doesn’t love money.
 1. Bob loves money.
