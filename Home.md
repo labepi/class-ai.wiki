@@ -87,6 +87,30 @@ Y = j.
 
 > **NOTA** - É possível experimentar programação em Prolog na plataforma on-line [SWISH](https://swish.swi-prolog.org/).
 
+## Exemplos
+
+1. Alice doesn’t love money.
+1. Bob loves money.
+1. Carol knew where the money was.
+1. David works for Herman.
+1. All who stole money love money.
+1. All who stole money knew where the money was.
+1. All who work for Herman hate Herman.
+1. All who hate Herman stole money.
+
+```prolog
+does_not_love_money(alice).
+loves_money(bob).
+knew_where_was(carol).
+works(david, herman).
+loves_money(X) :- guilty(X).
+knew_where_was(X) :- guilty(X).
+hate(X, herman) :- works(X, herman).
+guilty(X) :- hate(X, herman).
+innocent(X) :- does_not_love_money(X).
+```
+
+
 # References
 
 [1] Harry Gensler. [Introduction to Logic](https://www.routledge.com/Introduction-to-Logic/Gensler/p/book/9781138910591).  
