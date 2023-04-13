@@ -66,7 +66,7 @@ Sobre a sintaxe da linguagem cabe reforçar que todos o elementos terminam com `
 
 Uma questão importante relacionada a utilização de cláusulas de Horn é que o processo de dedução ou prova de programas é significativamente simplificado por causa da sua sintaxe simples. Embora essa simplificação reduza o poder de expressão da lógica de predicados, é conhecido que com a utilização cláusulas de Horn é possível construir programas com a mesma representatividade computacional da máquina de Turing. Ou seja, a utilização de cláusulas de Horn permite escrever programas para tudo que é conhecido como computável.
 
-Consider o seguinte programa.
+Considere o seguinte programa.
 
 ```prolog
 lover(r).
@@ -89,6 +89,8 @@ Y = j.
 
 ## Exemplos
 
+### Dedução
+
 1. Alice doesn’t love money.
 1. Bob loves money.
 1. Carol knew where the money was.
@@ -110,6 +112,27 @@ guilty(X) :- hate(X, herman).
 innocent(X) :- does_not_love_money(X).
 ```
 
+### Cálculo
+
+A relação fatorial $F(n,r)$ é verdadeira se $r=n!$.
+Por definição, $F(0,1)$ é verdadeiro e pode-se tratá-lo como fato.
+Porém, para o caso de $n>0$, podendo ser representado por $B(n,0)$, é possível definir recursivamente o fatorial a partir da multiplicação $n$ pelo termo $r_1$ da relação verdadeira $F(n_1,r_1)$, onde $n_1=n-1$ .
+Escrevendo a relação de subtração como $M(n,1)$ e a de multiplicação como $P(n,r_1)$, é possível definir a seguinte cláusula definitiva ou regra
+$$F(n,r) \leftarrow B(n,0) \wedge I(n_1, M(n,1)) \wedge F(n_1,r_1) \wedge I(r, P(n,r_1)) \text{ ,}$$
+onde o predicado $I(a,b)$ é verdadeiro se é possível vincular o termo $b$ ao termo não vinculado $a$.
+
+Nessa cláusula definitiva é primeiro verificado pela avaliação do primeiro literal se $n>0$.
+Se verdadeiro, o segundo literal vincula à variável $n_1$ o valor $n-1$.
+A resolução do terceiro literal pelo sistema de dedução irá vincular a variável $r_1$ o valor do $(n-1)!$.
+Com a vinculação de $r_1$, o quarto literal vincula à variável $r$ o resultado de $n \times r_1$, concluindo a inferência de $F(n,r)$.
+
+```prolog
+factorial(0, 1).
+factorial(N, R) :- >(N, 0),
+                   is(N1, -(N, 1)),
+                   factorial(N1, R1),
+                   is(R, *(N, R1)).
+```
 
 # References
 
