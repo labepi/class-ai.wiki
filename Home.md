@@ -116,7 +116,7 @@ innocent(X) :- does_not_love_money(X).
 
 A relação fatorial $F(n,r)$ é verdadeira se $r=n!$.
 Por definição, $F(0,1)$ é verdadeiro e pode-se tratá-lo como fato.
-Porém, para o caso de $n>0$, podendo ser representado por $B(n,0)$, é possível definir recursivamente o fatorial a partir da multiplicação $n$ pelo termo $r_1$ da relação verdadeira $F(n_1,r_1)$, onde $n_1=n-1$ .
+Porém, para o caso de $n>0$, aqui representado por $B(n,0)$, é possível definir recursivamente o fatorial a partir da multiplicação $n \times r_1$ da relação $F(n_1,r_1)$, onde $n_1=n-1$ .
 Escrevendo a relação de subtração como $M(n,1)$ e a de multiplicação como $P(n,r_1)$, é possível definir a seguinte cláusula definitiva ou regra
 $$F(n,r) \leftarrow B(n,0) \wedge I(n_1, M(n,1)) \wedge F(n_1,r_1) \wedge I(r, P(n,r_1)) \text{ ,}$$
 onde o predicado $I(a,b)$ é verdadeiro se é possível vincular o termo $b$ ao termo não vinculado $a$.
