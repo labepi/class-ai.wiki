@@ -123,27 +123,40 @@ Uma questão importante relacionada a utilização de cláusulas de Horn é que 
 
 ### Básico
 
-Considere o seguinte programa.
+Considere o seguinte programa composto por três fatos.
 
 ```prolog
-love(romeo,juliet).
-love(paris,juliet).
+love(romeo, juliet).
+love(paris, juliet).
+love(juliet, juliet).
 ```
 
-Esse programa representa um dos possíveis universos de discurso do argumento apresentado no início da Secção [Predicate Logic](#predicate-logic).
+Esse programa representa um dos possíveis universos de discurso do argumento apresentado no início da Seção [Predicate Logic](#predicate-logic).
+Temos na premissa que $(\exists y)(\forall x)Lxy$, ou seja, um universo de discurso em que existe pelo menos um indivíduo que é amado por todos.
+No exemplo, acima, esse indivíduo é `juliet`.
 
 ```
-?- love(X,Y).
+?- love(romeo,juliet).
+true.
+```
+
+Ao se criar a consulta `love(X, Y)` o Prolog tenta encontrar termos que possam substituir as veriáveis `X` e `Y` a fim de tornar a consulta verdadeira.
+
+```
+?- love(X, Y).
 X = romeo,
 Y = juliet 
 ```
 
 ```
-?- love(X,Y).
+?- love(X, Y).
 X = romeo,
 Y = juliet ;
 X = paris,
-Y = juliet.
+Y = juliet ;
+X = Y, Y = juliet.
+
+?- 
 ```
 
 > **NOTA** - É possível experimentar programação em Prolog na plataforma on-line [SWISH](https://swish.swi-prolog.org/).
