@@ -181,7 +181,7 @@ X = Y, Y = juliet.
 
 ?- 
 ```
-Onde o símbolo `;` representa o $\vee$ (ou inclusivo).
+Onde o símbolo `,` representa a conjunção, e o símbolo `;` representa a disjunção $\vee$ (ou inclusivo).
 
 Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
 
