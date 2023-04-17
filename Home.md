@@ -136,16 +136,18 @@ Temos na premissa que $(\exists y)(\forall x)Lxy$, ou seja, um universo de discu
 No exemplo acima, esse indivíduo é `juliet`.
 Com o programa definido, é possível criar cláusulas de consulta.
 
-```prolog
+```
 ?- love(romeo, juliet).
 true.
 ```
+
+> **NOTA** - É possível experimentar programação em Prolog na plataforma on-line [SWISH](https://swish.swi-prolog.org/).
 
 Nesse exemplo, o objetivo da consulta `love(romeo, juliet)` tem como resultado o valor verdade `true`.
 Isso quer dizer que o Prolog encontrou uma forma de demonstrar que o objetivo é verdadeiro com base no programa escrito.
 Considere agora as seguintes consultas.
 
-```prolog
+```
 ?- love(romeo, paris).
 false.
 
@@ -158,15 +160,16 @@ No primeiro caso, `love(romeo, paris)`, o Prolog não encontrou uma forma de pro
 Veja que isso também é reforçado pela segunda consulta do exemplo.
 O programa também conclui que `love(juliet, romeo)` é falso, pois não há como concluir isso com base no programa apresentado.
 
-> **NOTA** - Como exercício é possível escrever a relação $Lab$ como comutativa e ver se o resultado da segunda consulta se altera.
-
-Ao se criar a consulta `love(X, Y)` o Prolog tenta encontrar termos que possam substituir as veriáveis `X` e `Y` a fim de tornar a consulta verdadeira.
+Uma consulta em Prolog pode ser mais generalista através da utilização de variáveis.
+Por exemplo, é possível com objetivo `love(rome, X)` buscar por uma solução para `X` que torne o objetivo verdadeiro.
 
 ```
-?- love(X, Y).
-X = romeo,
-Y = juliet 
+?- love(romeo, X).
+X = juliet.
 ```
+
+Nesse caso, tem-se como resposta uma solução para a variável `X`.
+De forma ainda mais geral, é possível criar a consulta `love(X, Y)`, onde o Prolog tentará encontrar termos que possam substituir as variáveis `X` e `Y` a fim de tornar a consulta verdadeira.
 
 ```
 ?- love(X, Y).
@@ -178,25 +181,7 @@ X = Y, Y = juliet.
 
 ?- 
 ```
-
-> **NOTA** - É possível experimentar programação em Prolog na plataforma on-line [SWISH](https://swish.swi-prolog.org/).
-
-```prolog
-lover(r).
-lover(p).
-loved(j).
-love(X,Y):-lover(X),loved(Y).
-```
-
-Ao realizar a consulta `?- love(X,Y).` tem-se o seguinte resultado.
-
-```
-?- love(X,Y).
-X = r,
-Y = j ;
-X = p,
-Y = j.
-```
+Onde o símbolo `;` representa o $\vee$ (ou inclusivo).
 
 Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
 
