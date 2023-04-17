@@ -219,6 +219,10 @@ works(david, herman).
 
 ### Cálculo
 
+```prolog
+prime(X) :- >(X 1).
+```
+
 A relação fatorial $F(n,r)$ é verdadeira se $r=n!$.
 Por definição, $F(0,1)$ é verdadeiro e pode-se tratá-lo como fato.
 Porém, para o caso de $n>0$, aqui representado por $B(n,0)$, é possível definir recursivamente o fatorial a partir da multiplicação $n \times r_1$, onde $r_1$ é termo da relação $F(n_1,r_1)$, para $n_1=n-1$ .
