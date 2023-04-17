@@ -200,15 +200,15 @@ Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
 1. All who hate Herman stole money.
 
 ```prolog
-does_not_love_money(alice).
-loves_money(bob).
-knew_where_was(carol).
+does_not_love(alice, money).
+love(bob, money).
+knew_where_was(carol, money).
 works(david, herman).
-loves_money(X) :- guilty(X).
-knew_where_was(X) :- guilty(X).
+love(X, money) :- guilty(X).
+knew_where_was(X, money) :- guilty(X).
 hate(X, herman) :- works(X, herman).
 guilty(X) :- hate(X, herman).
-innocent(X) :- does_not_love_money(X).
+innocent(X) :- does_not_love(X, money).
 ```
 
 ### Cálculo
