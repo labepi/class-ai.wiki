@@ -45,6 +45,7 @@ Em `4` tem-se a negação do quantificador existencial.
 Utilizando a regra  
 `RE`: $\neg(\exists x)Px \rightarrow (\forall x)\neg Px$ ,  
 é possível concluir $(\forall y)\neg Lay$ .
+Dessa forma, utilizando a regra `RE` em `4` e instanciando o quantificador existencial da premissa `1` em $b$ (uma vez que $a$ já foi utilizado) com a regra `DE`, tem-se o seguinte resultado.
 
 ` 1` $(\exists y)(\forall x)Lxy \qquad$                           `premissa`  
 `  ` $\bullet \therefore (\forall x)(\exists y)Lxy \qquad$        `conclusão`  
@@ -52,8 +53,19 @@ Utilizando a regra
 ` 3` $\therefore (\exists x)\neg(\exists y)Lxy \qquad$            `RU em 2`  
 ` 4` $\therefore \neg(\exists y)Lay \qquad$                       `DE em 3`  
 ` 5` $\therefore (\forall y)\neg Lay \qquad$                      `RE em 4`  
+` 6` $\therefore (\forall x)Lxb \qquad$                           `DE em 1`  
 
-A seguir, é possível verificar que o argumento é válido pela seguinte prova por contradição.
+Nesse ponto é possível identificar que é possível chegar a uma contradição ao instanciar o quantificador universal de `5` em $b$ (resultando em $\neg Lab$) e o de `6` em $a$ (resultando em $Lab$).
+Utilizando a regra  
+`DU`: $(\forall x)Px \rightarrow Pt$ ,  
+onde $t$ pode ser qualquer letra pois o quantificador universal se aplica a qualquer elemento do universo de discurso.
+
+Com a contradição, é possível concluir que a suposição inicial é falsa por `RAA` (*reductio ad absurdum*, ou, redução ao absurdo).
+Resultando em $\neg\neg(\forall x)(\exists y)Lxy$.
+Para concluir a prova, bloqueia-se tudo que foi derivado desde a suposição e, utilizando a regra  
+`SN`: $\neg\neg P \rightarrow P$  
+remove-se a dupla negação (resultando em $(\forall x)(\exists y)Lxy$, a conclusão inicial).
+Dessa forma, é possível verificar que o argumento é válido pela seguinte prova por contradição.
 
 ` 1` $(\exists y)(\forall x)Lxy \qquad$                           `premissa`  
 `  ` $\bullet \therefore (\forall x)(\exists y)Lxy \qquad$        `conclusão`  
@@ -66,6 +78,10 @@ A seguir, é possível verificar que o argumento é válido pela seguinte prova 
 ` 8` $\bullet \therefore \neg {L}ab \qquad$                       `DU em 5`  
 ` 9` $\therefore \neg\neg(\forall x)(\exists y)Lxy \qquad$        `RAA em 2, cont. 7 e 8`  
 `10` $\therefore (\forall x)(\exists y)Lxy \qquad$                `SN em 9`
+
+O método de prova por contradição e a utilização de argumentos da lógica de predicados são a base conceitual necessária para compreender a linguagem de programação Prolog.
+A seguir, são apresentadas as cláusulas de Horn.
+Elas são a fundamentação da linguagem e da gramática utilizada para definir argumentos da lógica de predicados em Prolog.
 
 ## Horn Clauses
 
