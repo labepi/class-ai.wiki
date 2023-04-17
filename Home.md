@@ -185,9 +185,8 @@ Onde o símbolo `;` representa o $\vee$ (ou inclusivo).
 
 Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
 
-1. True: ;
-1. False: ; e
-1. Uma solução: .
+1. Uma avaliação da cláusula objetivo: `true` ou `false`; ou
+1. Uma solução: podendo ser única ou um conjunto de soluções.
 
 ### Dedução
 
