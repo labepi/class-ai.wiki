@@ -133,12 +133,32 @@ love(juliet, juliet).
 
 Esse programa representa um dos possíveis universos de discurso do argumento apresentado no início da Seção [Predicate Logic](#predicate-logic).
 Temos na premissa que $(\exists y)(\forall x)Lxy$, ou seja, um universo de discurso em que existe pelo menos um indivíduo que é amado por todos.
-No exemplo, acima, esse indivíduo é `juliet`.
+No exemplo acima, esse indivíduo é `juliet`.
+Com o programa definido, é possível criar cláusulas de consulta.
 
-```
-?- love(romeo,juliet).
+```prolog
+?- love(romeo, juliet).
 true.
 ```
+
+Nesse exemplo, o objetivo da consulta `love(romeo, juliet)` tem como resultado o valor verdade `true`.
+Isso quer dizer que o Prolog encontrou uma forma de demonstrar que o objetivo é verdadeiro com base no programa escrito.
+Considere agora as seguintes consultas.
+
+```prolog
+?- love(romeo, paris).
+false.
+
+?- love(juliet, romeo).
+false.
+```
+
+No primeiro caso, `love(romeo, paris)`, o Prolog não encontrou uma forma de provar o objetivo e, por isso, o considerou falso (`false`).
+É importante destacar que a linguagem considera que o universo de discurso é fechado e, portanto, tudo aquilo que ela não consegue provar é considerado por ela falso.
+Veja que isso também é reforçado pela segunda consulta do exemplo.
+O programa também conclui que `love(juliet, romeo)` é falso, pois não há como concluir isso com base no programa apresentado.
+
+> **NOTA** - Como exercício é possível escrever a relação $Lab$ como comutativa e ver se o resultado da segunda consulta se altera.
 
 Ao se criar a consulta `love(X, Y)` o Prolog tenta encontrar termos que possam substituir as veriáveis `X` e `Y` a fim de tornar a consulta verdadeira.
 
@@ -177,6 +197,12 @@ Y = j ;
 X = p,
 Y = j.
 ```
+
+Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
+
+1. True: ;
+1. False: ; e
+1. Uma solução: .
 
 ### Dedução
 
