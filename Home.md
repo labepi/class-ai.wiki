@@ -1,7 +1,7 @@
 # Prolog Programming
 
 Prolog é uma linguagem declarativa fundamentada na utilização de um formato específico de construção de cláusulas da lógica de predicados.
-Essas cláusulas, denominadas cláusulas de Horn, e conceitos da lógica de predicados são explorados a seguir.
+Essas cláusulas, denominadas cláusulas de Horn, e conceitos da lógica de predicados apresentados a seguir.
 
 ## Predicate Logic
 
@@ -14,14 +14,53 @@ Assumindo, por exemplo, que o predicado relacional $Lab$ estabelece que $a$ gost
 A partir dessa única premissa, o argumento conclui que para todo $x$ existe $y$ tal que $x$ gosta de $y$.
 Em linguagem natural, o argumento define que se existe alguém de quem todo mundo gosta, então todo mundo gosta de alguém.
 
+É possível utilizar o método de prova por contradição para tentar verificar a validade do argumento.
+Para isso, bloqueia-se a conclusão e supõe-se que ela é falsa.
+
+` 1` $(\exists y)(\forall x)Lxy \qquad$                           `premissa`  
+`  ` $\bullet \therefore (\forall x)(\exists y)Lxy \qquad$        `conclusão`  
+` 2` $\text{ sup. } \neg(\forall x)(\exists y)Lxy \qquad$         `suposição`  
+
+Na suposição tem-se a negação do quantificador universal.
+Utilizando a regra  
+`RU`: $\neg(\forall x)Px \rightarrow (\exists x)\neg Px$ ,  
+é possível concluir $(\exists x)\neg(\exists y)Lxy$ .
+
+` 1` $(\exists y)(\forall x)Lxy \qquad$                           `premissa`  
+`  ` $\bullet \therefore (\forall x)(\exists y)Lxy \qquad$        `conclusão`  
+` 2` $\text{ sup. } \neg(\forall x)(\exists y)Lxy \qquad$         `suposição`  
+` 3` $\therefore (\exists x)\neg(\exists y)Lxy \qquad$            `RU em 2`  
+
+Com a reescrita da sentença `2` na `3` é possível instanciar o quantificador existencial utilizando a regra  
+`DE`: $(\exists x)Px \rightarrow Pt$ ,  
+onde $t$ é uma letra que ainda não foi utilizada.
+
+` 1` $(\exists y)(\forall x)Lxy \qquad$                           `premissa`  
+`  ` $\bullet \therefore (\forall x)(\exists y)Lxy \qquad$        `conclusão`  
+` 2` $\text{ sup. } \neg(\forall x)(\exists y)Lxy \qquad$         `suposição`  
+` 3` $\therefore (\exists x)\neg(\exists y)Lxy \qquad$            `RU em 2`  
+` 4` $\therefore \neg(\exists y)Lay \qquad$                       `DE em 3`  
+
+Em `4` tem-se a negação do quantificador existencial.
+Utilizando a regra  
+`RE`: $\neg(\exists x)Px \rightarrow (\forall x)\neg Px$ ,  
+é possível concluir $(\forall y)\neg Lay$ .
+
+` 1` $(\exists y)(\forall x)Lxy \qquad$                           `premissa`  
+`  ` $\bullet \therefore (\forall x)(\exists y)Lxy \qquad$        `conclusão`  
+` 2` $\text{ sup. } \neg(\forall x)(\exists y)Lxy \qquad$         `suposição`  
+` 3` $\therefore (\exists x)\neg(\exists y)Lxy \qquad$            `RU em 2`  
+` 4` $\therefore \neg(\exists y)Lay \qquad$                       `DE em 3`  
+` 5` $\therefore (\forall y)\neg Lay \qquad$                      `RE em 4`  
+
 A seguir, é possível verificar que o argumento é válido pela seguinte prova por contradição.
 
 ` 1` $(\exists y)(\forall x)Lxy \qquad$                           `premissa`  
 `  ` $\bullet \therefore (\forall x)(\exists y)Lxy \qquad$        `conclusão`  
 ` 2` $\bullet \text{ sup. } \neg(\forall x)(\exists y)Lxy \qquad$ `suposição`  
-` 3` $\circ \therefore (\exists x)\neg(\exists y)Lxy \qquad$      `RQ em 2`  
+` 3` $\circ \therefore (\exists x)\neg(\exists y)Lxy \qquad$      `RU em 2`  
 ` 4` $\circ \therefore \neg(\exists y)Lay \qquad$                 `DE em 3`  
-` 5` $\circ \therefore (\forall y)\neg Lay \qquad$                `RQ em 4`  
+` 5` $\circ \therefore (\forall y)\neg Lay \qquad$                `RE em 4`  
 ` 6` $\circ \therefore (\forall x)Lxb \qquad$                     `DE em 1`  
 ` 7` $\circ \therefore Lab \qquad$                                `DU em 6`  
 ` 8` $\bullet \therefore \neg {L}ab \qquad$                       `DU em 5`  
