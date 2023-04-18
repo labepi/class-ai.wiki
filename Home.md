@@ -219,6 +219,8 @@ works(david, herman).
 
 ### Cálculo
 
+#### Primalidade
+
 ```prolog
 prime(X) :- is(Y, -(X, 1)), prime(X, Y).
 prime(X, Y) :- =(Y, 1);
@@ -227,6 +229,8 @@ prime(X, Y) :- =(Y, 1);
                is(Z, -(Y, 1)),
                prime(X, Z).
 ```
+
+#### Fatorial
 
 A relação fatorial $F(n,r)$ é verdadeira se $r=n!$.
 Por definição, $F(0,1)$ é verdadeiro e pode-se tratá-lo como fato.
