@@ -254,6 +254,37 @@ factorial(N, R) :- >(N, 0),
                    is(R, *(N, R1)).
 ```
 
+### Busca
+
+![Robot Walk](https://github.com/jpzm/class-ai/blob/main/share/robot-walk.svg)
+
+```prolog
+adjacent(a1, a2). adjacent(a1, b1).
+adjacent(a2, a1). adjacent(a2, a3). adjacent(a2, b2).
+adjacent(a3, a2). adjacent(a3, a4). adjacent(a3, b3).
+adjacent(a4, a3). adjacent(a4, a5). adjacent(a4, b4).
+adjacent(a5, a4). adjacent(a5, b5).
+
+[...]
+
+path(X, Y) :- path(X, Y, P), print(P).
+path(X, Y, P) :- path(X, Y, F, [X]), append([X], F, P), !.
+path(X, Y, P, V) :- adjacent(X, Y),
+                    append([Y], [], P);
+                    adjacent(X, Z),
+                    not(member(Z, V)),
+                    append([Z], V, W),
+                    path(Z, Y, F, W),
+                    append([Z], F, P).
+```
+
+```console
+term@ai$ swipl -q robot.pl 
+?- path(a1, e5).
+[a1,a2,a3,a4,a5,b5,c5,d5,e5]
+true.
+```
+
 # References
 
 [1] Harry Gensler. [Introduction to Logic](https://www.routledge.com/Introduction-to-Logic/Gensler/p/book/9781138910591).  
