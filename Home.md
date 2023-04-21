@@ -218,7 +218,7 @@ works(david, herman).
 ```
 
 ```console
-$ swipl -q party.pl 
+term@ai$ swipl -q party.pl 
 ?- stole(X, money).
 X = david.
 
