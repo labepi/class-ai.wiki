@@ -217,21 +217,18 @@ stole(X, money) :- hate(X, herman).
 works(david, herman).
 ```
 
-### Cálculo
+```console
+$ swipl -q party.pl 
+?- stole(X, money).
+X = david.
 
-#### Primalidade
-
-```prolog
-prime(X) :- is(Y, -(X, 1)), prime(X, Y).
-prime(X, Y) :- =(Y, 1);
-               >(X, 1),
-               >(mod(X, Y), 0),
-               is(Z, -(Y, 1)),
-               prime(X, Z).
+?- did_not_stole(X, money).
+X = alice.
 ```
 
-#### Fatorial
+### Cálculo
 
+O cálculo do fatorial de $n$ é um dos problemas clássicos para introduzir conceitos aritméticos e de recursão em um linguagem de programação.
 A relação fatorial $F(n,r)$ é verdadeira se $r=n!$.
 Por definição, $F(0,1)$ é verdadeiro e pode-se tratá-lo como fato.
 Porém, para o caso de $n>0$, aqui representado por $B(n,0)$, é possível definir recursivamente o fatorial a partir da multiplicação $n \times r_1$, onde $r_1$ é termo da relação $F(n_1,r_1)$, para $n_1=n-1$ .
