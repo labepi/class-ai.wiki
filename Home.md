@@ -178,9 +178,8 @@ Y = juliet ;
 X = paris,
 Y = juliet ;
 X = Y, Y = juliet.
-
-?- 
 ```
+
 Onde o símbolo `,` representa a conjunção $\wedge$ , e o símbolo `;` representa a disjunção $\vee$ (ou inclusivo).
 
 Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
@@ -189,6 +188,8 @@ Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
 1. Uma solução: podendo ser única ou um conjunto de soluções.
 
 ### Dedução
+
+No exemplo a seguir, inspirado no livro do Harry J. Gensler, tem-se um conjunto de fatos sobre uma festa em que o dinheiro de Herman foi roubado.
 
 1. Alice doesn’t love money.
 1. Bob loves money.
@@ -199,23 +200,26 @@ Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
 1. All who work for Herman hate Herman.
 1. All who hate Herman stole money.
 
+Podemos traduzi-los para lógica de predicados a fim de verificar se é possível identificar culpados e inocentes.
+
 ```prolog
 did_not_stole(X, money) :- does_not_love(X, money).
-
 does_not_love(alice, money).
-
 hate(X, herman) :- works(X, herman).
-
 knew_where_was(carol, money).
 knew_where_was(X, money) :- stole(X, money).
-
 love(bob, money).
 love(X, money) :- stole(X, money).
-
 stole(X, money) :- hate(X, herman).
-
 works(david, herman).
 ```
+
+Nessa tradução, um dos fatos originais é que Alice não gosta de dinheiro.
+Como a falha em provar resulta em `false`.
+Deve-se reescrever um novo predicado, no caso `does_not_love(alice, money)`.
+Como a regra `love(X, money) :- stole(X, money)` é importante para inocentar Alice, devemos reescreve-la considerando o novo predicado `does_not_love(X, Y)`.
+Como a tabela verdade de $(P \rightarrow Q)$ é igual a $(\neg Q \rightarrow \neg P)$, é possível reescrever a regra como sendo `did_not_stole(X, money) :- does_not_love(X, money)`.
+Dessa forma, é possível realizar uma consulta para, com base no fatos, provar a culpabilidade e a inocência.
 
 ```console
 term@ai$ swipl -q party.pl 
@@ -225,6 +229,10 @@ X = david.
 ?- did_not_stole(X, money).
 X = alice.
 ```
+
+Com base nos fatos, não é possível concluir sobre a culpa ou inocência de Bob, Carol ou Herman.
+
+> **NOTA** - O programa utilizado nesse exemplo está disponível no arquivo [`party.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/party.pl) no repositório. Uma versão estendida está disponível no arquivo [`party-plus.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/party-plus.pl).
 
 ### Cálculo
 
