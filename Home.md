@@ -259,6 +259,19 @@ factorial(N, R) :- >(N, 0),
                    is(R, *(N, R1)).
 ```
 
+Com base no programa pode-se verificar o resultado das seguintes consultas.
+
+```console
+term@ai$ swipl -q factorial.pl
+?- factorial(0, R).
+R = 1 .
+
+?- factorial(5, R).
+R = 120 .
+```
+
+> **NOTA** - O programa utilizado nesse exemplo está disponível no arquivo [`factorial.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/factorial.pl) no repositório. Também é possível encontrar exemplos para o teste de primalidade no arquivo [`prime.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/prime.pl) e cálculo de raiz exata no arquivo [`root.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/root.pl).
+
 ### Busca
 
 ![Robot Walk](https://github.com/jpzm/class-ai/blob/main/share/robot-walk.svg)
