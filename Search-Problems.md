@@ -4,7 +4,7 @@
 
 ## Generic Search
 
-`   `$\text{algorithm search}(G, v)$  
+`  `$\text{algorithm search}(G, v)$  
 `1.`$\qquad m \leftarrow \text{memory}()$  
 `2.`$\qquad m\cdot\text{insert}(v)$  
 `3.`$\qquad \text{while not empty}(m) \text{ do}$  
