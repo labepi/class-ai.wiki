@@ -2,6 +2,10 @@
 
 ![Robot Walk](https://raw.githubusercontent.com/jpzm/class-ai/main/share/robot-walk.svg)
 
+1. **completeness**: ;
+1. **optimality**: ;
+1. **complexity**: .
+
 ## Generic Search
 
 `  `$\text{algorithm search}(G, v)$  
