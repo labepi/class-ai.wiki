@@ -1,4 +1,4 @@
-# Prolog Programming
+# Introduction
 
 Prolog é uma linguagem declarativa fundamentada na utilização de um formato específico de construção de cláusulas da lógica de predicados.
 Essas cláusulas, denominadas cláusulas de Horn, e conceitos da lógica de predicados apresentados a seguir.
