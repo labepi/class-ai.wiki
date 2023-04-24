@@ -123,7 +123,7 @@ Sobre a sintaxe da linguagem cabe reforçar que todos o elementos terminam com `
 
 Uma questão importante relacionada a utilização de cláusulas de Horn é que o processo de dedução ou prova de programas é significativamente simplificado por causa da sua sintaxe simples. Embora essa simplificação reduza o poder de expressão da lógica de predicados, é conhecido que com a utilização cláusulas de Horn é possível construir programas com a mesma representatividade computacional da máquina de Turing. Ou seja, a utilização de cláusulas de Horn permite escrever programas para tudo que é conhecido como computável.
 
-### Básico
+### Basics
 
 Considere o seguinte programa composto por três fatos.
 
@@ -189,7 +189,7 @@ Em Prolog, as respostas a uma cláusula consulta podem ser dos seguintes tipo.
 1. Uma avaliação da cláusula objetivo: `true` ou `false`; ou
 1. Uma solução: podendo ser única ou um conjunto de soluções.
 
-### Dedução
+### Deduction
 
 No exemplo a seguir, inspirado no livro do Harry J. Gensler, tem-se um conjunto de fatos sobre uma festa em que o dinheiro de Herman foi roubado.
 
@@ -236,7 +236,7 @@ Com base nos fatos, não é possível concluir sobre a culpa ou inocência de Bo
 
 > **NOTA** - O programa utilizado nesse exemplo está disponível no arquivo [`party.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/party.pl) no repositório. Uma versão estendida está disponível no arquivo [`party-plus.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/party-plus.pl).
 
-### Cálculo
+### Calculation
 
 O cálculo do fatorial de $n$ é um dos problemas clássicos para introduzir conceitos aritméticos e de recursão em um linguagem de programação.
 A relação fatorial $F(n,r)$ é verdadeira se $r=n!$.
@@ -274,7 +274,7 @@ R = 120 .
 
 > **NOTA** - O programa utilizado nesse exemplo está disponível no arquivo [`factorial.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/factorial.pl) no repositório. Também é possível encontrar exemplos para o teste de primalidade no arquivo [`prime.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/prime.pl) e cálculo de raiz exata no arquivo [`root.pl`](https://github.com/jpzm/class-ai/blob/main/prolog/root.pl).
 
-### Busca
+### Search
 
 ![Robot Walk](https://github.com/jpzm/class-ai/blob/main/share/robot-walk.svg)
 
