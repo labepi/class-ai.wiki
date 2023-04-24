@@ -1,7 +1,9 @@
 # Introduction
 
+A representação de conhecimento em sistemas de inteligência artificial simbólica é fundamentada, principalmente na lógica de predicados.
+Especificamente, em fatos e regras definidos por meio de uma linguagem de programação baseada em, ou que implemente, essa lógica.
 Prolog é uma linguagem declarativa fundamentada na utilização de um formato específico de construção de cláusulas da lógica de predicados.
-Essas cláusulas, denominadas cláusulas de Horn, e conceitos da lógica de predicados apresentados a seguir.
+Essas cláusulas, denominadas cláusulas de Horn, e conceitos da lógica de predicados são apresentados a seguir.
 
 ## Predicate Logic
 
