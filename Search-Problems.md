@@ -23,7 +23,37 @@
 ## Depth-first Search
 
 O algoritmo de Busca em Profundidade (do inglês, Depth-First Search, ou DFS) é um algoritmo utilizado para percorrer ou buscar soluções em árvores ou grafos.
+Usa uma estratégia de memória do tipo pilha (FIFO).
 
 ## Breadth-first Search
 
 O algoritmo de Busca em Largura (do inglês, Breadth-First Search, ou BFS) é um algoritmo utilizado para percorrer ou buscar soluções em árvores ou grafos.
+Usa uma estratégia de memória do tipo fila (LIFO).
+
+## Exemplo
+
+```mermaid
+graph LR;
+    a((A));
+    b((B));
+    c((C));
+    d((D));
+    a ---|w| b;
+    a ---|x| c;
+    b ---|y| d;
+    c ---|z| d;
+```
+
+[Trivial Graph Format](https://en.wikipedia.org/wiki/Trivial_Graph_Format) (TGF)
+
+```
+1 A
+2 B
+3 C
+4 D
+#
+1 2 w
+1 3 x
+2 4 y
+3 4 z
+```
