@@ -276,7 +276,7 @@ R = 120 .
 
 ### Search
 
-![Robot Walk](https://github.com/jpzm/class-ai/blob/main/share/robot-walk.svg)
+![Robot Walk](https://github.com/jpzm/class-ai/blob/main/search/data/robot-walk.svg)
 
 ```prolog
 adjacent(a1, a2). adjacent(a1, b1).
