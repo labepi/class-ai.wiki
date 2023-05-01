@@ -1,6 +1,6 @@
 # Introduction
 
-![Robot Walk](https://raw.githubusercontent.com/jpzm/class-ai/main/share/robot-walk.svg)
+![Robot Walk](https://raw.githubusercontent.com/jpzm/class-ai/main/search/data/robot-walk.svg)
 
 1. **completeness**: a estratégia irá encontrar uma solução sempre que ela existir;
 1. **optimality**: a solução encontrada é a melhor dentre todas as possíveis;
