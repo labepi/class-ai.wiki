@@ -17,8 +17,7 @@
 `5.`$\qquad|\qquad \text{if not } (w\cdot\text{visited}) \text{ then}$  
 `6.`$\qquad|\qquad|\qquad w\cdot\text{visited} \leftarrow \text{true}$  
 `7.`$\qquad|\qquad|\qquad \text{for each } z \in A(w) \text{ do}$  
-`8.`$\qquad|\qquad|\qquad|\qquad m\cdot\text{insert}(z)$  
-`9.`$\qquad|\qquad|\qquad|\qquad z\cdot\text{origin} \leftarrow w$  
+`8.`$\qquad|\qquad|\qquad|\qquad m\cdot\text{insert}(z)$    
 
 ## Depth-first Search
 
