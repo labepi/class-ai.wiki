@@ -7,3 +7,10 @@ This wiki has the purpose to assist students on the activities of the Artificial
 [Knowledge and Logic](https://github.com/jpzm/class-ai/wiki/Knowledge-and-Logic) - an overview of knowledge representation and Prolog programming.  
 [Search Problems](https://github.com/jpzm/class-ai/wiki/Search-Problems) - an overview of fundamental algorithms used to solve problems by searching.  
 [Machine Learning](https://github.com/jpzm/class-ai/wiki/Machine-Learning) - an overview of machine learning fundamentals.
+
+## Projects
+
+  * [ai4games](https://github.com/br-adriel/ai-games-project): artificial intelligence for games;
+  * [sai](https://github.com/VictorRyan3612/language-ai): a new library or language for symbolic artificial intelligence;
+  * [precise-ai](https://github.com/GomesLuan/representacao_numerica): using precise float number representations for artificial intelligence applications;
+  * [embedded-ai](https://github.com/Gedsonfa/embarque_em_ia): a library for for artificial intelligence embedded applications.
