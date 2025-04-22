@@ -296,6 +296,27 @@ path(X, Y, P, V) :- adjacent(X, Y),
                     append([Z], V, W),
                     path(Z, Y, F, W),
                     append([Z], F, P).
+
+```
+
+```prolog
+path(X, Y) :- path(X, Y, P),            % Includes the P variable.
+              print(P).                 % Prints the path P.
+```
+
+```prolog
+path(X, Y, P) :- path(X, Y, F, [X]),    % Includes X in the memory.
+                 append([X], F, P).     % Appends X to the path P.
+```
+
+```prolog
+path(X, Y, P, V) :- adjacent(X, Y),     % Verify if X and Y are adjacent.
+                    append([Y], [], P); % Appends Y to the path P.
+                    adjacent(X, Z),     % Gets a Z adjacent to X.
+                    not(member(Z, V)),  % Verify if Z is not visited.
+                    append([Z], V, W),  % Appends Z to the memory.
+                    path(Z, Y, F, W),   % Finds a path from Z to Y.
+                    append([Z], F, P).  % Appends Z to the path.
 ```
 
 ```console
