@@ -4,10 +4,11 @@ This wiki has the purpose to assist students on the activities of the Artificial
 
 ## Content
 
-[Knowledge and Logic](https://github.com/jpzm/class-ai/wiki/Knowledge-and-Logic) - an overview of knowledge representation and Prolog programming.  
-[Search Problems](https://github.com/jpzm/class-ai/wiki/Search-Problems) - an overview of fundamental algorithms used to solve problems by searching.  
-[Neural Networks](https://github.com/jpzm/class-ai/wiki/Neural-Networks) - an overview of neural networks fundamentals.  
-[Reinforcement Learning](https://github.com/jpzm/class-ai/wiki/Reinforcement-Learning) - an overview of reinforcement learning fundamentals.
+[Knowledge and Logic](https://github.com/labepi/class-ai/wiki/Knowledge-and-Logic) - an overview of knowledge representation and Prolog programming.  
+[Search Problems](https://github.com/labepi/class-ai/wiki/Search-Problems) - an overview of fundamental algorithms used to solve problems by searching.  
+[Neural Networks](https://github.com/labepi/class-ai/wiki/Neural-Networks) - an overview of neural networks fundamentals.  
+[Decision Trees](https://github.com/labepi/class-ai/wiki/Decision-Trees) - an overview of decision trees fundamentals.  
+[Reinforcement Learning](https://github.com/labepi/class-ai/wiki/Reinforcement-Learning) - an overview of reinforcement learning fundamentals.
 
 ## Projects
 
