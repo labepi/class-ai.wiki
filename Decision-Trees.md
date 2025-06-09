@@ -1,5 +1,6 @@
 # Introduction
 
-
+* Classificação
+* Regressão
 
 # References
